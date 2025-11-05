@@ -1,0 +1,273 @@
+/* Your Stylesheet */
+
+/* All your edits should go here */
+
+#display-01 div {
+    display: inline-block;
+    border: 1px solid blue;
+    margin-left: 20px;
+}
+
+#display-02 span {
+    display: block;
+    border: 1px solid red;
+}
+
+#display-03 div {
+    display: inline-block;
+    border: 1px solid green;
+    width: 60px;
+    height: 60px;
+}
+
+#display-04 div:first-of-type {
+    display: none;
+}
+
+#display-04 div:last-of-type {
+    display: block;
+}
+
+#display-05 a {
+    display: block;
+    background-color: lightgray;
+    width: 50%;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+#boxmodel-01 div {
+
+    width: 50%;
+    height: 60px;
+    border: 15px solid black;
+    padding: 20px 0px 0px 20px;
+    margin: 0 auto;
+
+
+}
+
+#boxmodel-02 div {
+    box-sizing: border-box;
+    width: 50%;
+    height: 100px;
+    border: 15px solid black;
+    padding: 20px 0px 0px 20px;
+    margin: 0 auto;
+
+
+}
+
+#float-01 img {
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+#float-02 img {
+    float: right;
+    margin-left: 20px;
+    margin-bottom: 10px;
+
+}
+
+#float-02 p {
+    text-align: justify;
+}
+
+#float-03 img {
+    float: left;
+    margin: 20px;
+}
+
+#float-03 p.clear {
+    clear: left;
+}
+
+#float-04 img {
+    float: left;
+    margin: 20px;
+}
+
+#float-04 :first-child {
+    background-color: lightblue;
+    display: flow-root
+}
+
+#float-04 p.clear {
+    clear: left;
+}
+
+#float-05 {
+    width: 100%;
+    overflow: hidden;
+}
+
+#float-05 :first-child {
+    float: left;
+    width: 45%;
+    padding: 30px;
+    border-right: 1px solid black;
+}
+
+#float-05 :last-child {
+    float: right;
+    width: 45%;
+}
+
+#float-06 {
+    width: 100%;
+    overflow: hidden;
+}
+
+
+#float-06 div p:first-child {
+    float: left;
+    width: 48%;
+    padding: 20px;
+    border-right: 1px solid black;
+    box-sizing: border-box;
+}
+
+#float-06 div p:last-child {
+    float: right;
+    width: 48%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#float-06>p {
+    clear: both;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#position-01 div {
+    background-color: red;
+    width: 100px;
+    height: 100px;
+}
+
+#position-01 div:nth-child(2n) {
+    position: relative;
+    left: 100px;
+
+}
+
+#position-02 div {
+    border: 1px solid black;
+
+}
+
+#position-02 span {
+    position: absolute;
+}
+
+#position-02 span:nth-child(1) {
+    top: 0;
+    left: 0;
+}
+
+#position-02 span:nth-child(2) {
+    top: 0;
+    right: 0;
+}
+
+#position-02 span:nth-child(3) {
+    bottom: 0;
+    right: 0;
+}
+
+#position-02 span:nth-child(4) {
+    bottom: 0;
+    left: 0;
+}
+
+#position-03 div {
+    height: 100px;
+    border: 2px solid;
+    
+}
+#position-03 span:nth-child(1) {
+    position: absolute;
+    top: 60px;
+    left: 60px;
+}
+
+#position-03 span:nth-child(2) {
+    position: absolute;
+    top: 60px;
+    right: 60px;
+}
+
+#position-03 span:nth-child(3) {
+    position: absolute;
+    bottom: 60px;
+    right: 60px;
+}
+
+#position-03 span:nth-child(4) {
+    position: absolute;
+    bottom: 60px;
+    left: 60px;
+}
+
+#position-04  {
+position: absolute;
+    top: 0;
+}
+#position-05 {
+    position: relative;
+    height: 100%;
+}
+#position-05 .outer-box {
+    position: absolute;
+        width: 4rem;
+        height: 4rem;
+        background-color: lightgray;
+}
+#position-05 .outer-box:first-child {
+    left: 0px;
+    top: 0;
+    position: absolute;
+}
+#position-05 .outer-box:last-child {
+    right: 0px;
+    top: 0;
+    position: absolute;
+}
+#position-05 .inner-box {
+    position: absolute;
+    width: 1rem;
+    height: 1rem;
+    background-color: darkgray;
+    top: 40%;
+    left: 40%;
+}
+#position-06 {
+    background-color: lavender;
+}
+#position-07 a{
+    position: fixed;
+    height: 20px;
+    bottom: 20px;
+    right: 20px;
+    background-color: lightskyblue;
+    padding: 20px;
+}
+#position-07 a:hover{
+    background-color: deepskyblue;
+}
+#wrapper a:last-child{ 
+    position: absolute;
+    right : 20px;
+    bottom : 20px;
+    padding: 10px;
+    background-color: yellow;
+}
+#wrapper a:hover {
+    background-color: beige;
+}
+

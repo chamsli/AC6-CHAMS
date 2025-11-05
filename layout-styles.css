@@ -1,0 +1,74 @@
+#layout {
+    position: relative;
+    height: 100%;
+    width: 100vw;
+    background-color: rgb(14, 185, 207);
+    margin: 0;
+    font-family: Arial, sans-serif ;
+    font-size: 13px;
+}
+
+#wrapper {
+    width: 60%;
+    height: auto;
+    margin: 0 auto;
+    background-color: white;
+    position: relative;
+    padding-bottom: 40px;
+        overflow: visible;
+}
+
+#wrapper nav {
+    height: 60px;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    background-color: rgb(144, 221, 29);
+    
+}
+
+#wrapper nav a {
+    border-right: 1px solid grey;
+    line-height: 60px;
+    color: white;
+    padding: 20px;
+}
+
+#wrapper aside {
+     height: 100%;
+    width: 25%;
+    background-color: darkorange;
+     float: right;
+    margin: 50px 50px 0 0;
+    box-sizing: border-box;
+    color: white;
+    position: relative;
+        right: -15%; 
+        padding:  20px;
+       
+}
+
+#wrapper main {
+    height: 70%;
+    width: 80%;
+    margin: 20px ;
+    padding: 10px;
+    box-sizing: content-box;
+    color: black;
+min-height: 100%;
+margin-bottom: 20px;
+
+
+
+}
+
+
+#wrapper footer {
+    height: 40px;
+    width: 60vw;
+    background-color: palevioletred;
+    position: fixed;
+    bottom: 0;
+    color: black;
+
+}
